@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mahadevaswamy M 👋
 
-<!--
-**Mahadevaswamy-M/Mahadevaswamy-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at Presidency University, Bangalore
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Java Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building practical software applications and learning modern development technologies.
+
+### Technical Skills
+- **Programming:** Java, Python, PHP
+- **Backend:** Spring Boot, JDBC, Servlets, Node.js, Express
+- **Frontend:** HTML, CSS, React
+- **Database:** MySQL, MongoDB, SQLite
+- **Tools:** Git, GitHub, VS Code, Eclipse
+
+### Featured Projects
+- **NOVA AI Personal Assistant** – Python, PySide6, OpenAI API
+- **RemoteDesk** – Flutter, React, Node.js, WebSocket
+- **Blood Donor Management System** – PHP, MySQL
+- **Website Blocker** – Python, Tkinter
+
+### Currently
+- Improving my Java and backend development skills.
+- Practising Data Structures and Algorithms.
+- Looking for remote Software Developer Internship opportunities.
+
+📫 Email: maayims04@gmail.com
+
+🔗 GitHub: https://github.com/Mahadevaswamy-M
